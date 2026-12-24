@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "vite build --outDir dist/uniforms",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/", "destination": "/uniforms/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/uniforms/:path*", "destination": "/uniforms/index.html" }
+  ]
+}
