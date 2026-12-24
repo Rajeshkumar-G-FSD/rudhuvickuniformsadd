@@ -1,0 +1,1 @@
+The Vite public directory can be created here for approved logo assets and local product images.
